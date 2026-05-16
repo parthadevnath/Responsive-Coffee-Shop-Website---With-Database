@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coffee Shop — Responsive</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="#">Cafe<span>Bar</span></a>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h1>Stay awake, stay sharp, stay caffeinated.</h1>
+      <p>Brewed for thinkers, dreamers, and deadline chasers.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#menu">View Menu</a>
+        <a class="btn btn-outline" href="#contact">Order Now</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/coffee cup.jpeg" alt="Coffee cup">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container section-header">
+    <h2>About Us</h2>
+    <p>We are a small batch coffee shop focused on taste, sustainability and community.</p>
+  </div>
+  <div class="container about-grid">
+    <div class="about-card">
+      <img src="images/roasted been.webp" alt="">
+      <h3>Quality Beans</h3>
+      <p>We source only the finest beans from small farms and roast them in-house.</p>
+    </div>
+    <div class="about-card">
+      <img src="images/barista.jpg" alt="">
+      <h3>Expert Baristas</h3>
+      <p>Our baristas craft every cup with precision and care.</p>
+    </div>
+    <div class="about-card">
+      <img src="images/intrior cafe.webp" alt="">
+      <h3>Cozy Space</h3>
+      <p>Comfortable seating and warm vibes — the perfect place to relax or work.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Dynamic Menu Section -->
+<section id="menu" class="menu">
+  <div class="container section-header">
+    <h2>Our Menu</h2>
+    <p>From espresso shots to creamy lattes — something for every coffee lover.</p>
+  </div>
+  <div class="container menu-grid" id="menu-container"></div>
+</section>
+
+<section id="gallery" class="gallery">
+  <div class="container section-header">
+    <h2>Gallery</h2>
+    <p>Moments from our shop and handcrafted cups.</p>
+  </div>
+  <div class="container gallery-grid">
+    <img src="images/moment1.avif" alt="">
+    <img src="images/moment2.webp" alt="">
+    <img src="images/moment3.jpeg" alt="">
+    <img src="images/moment4.jpg" alt="">
+    <img src="images/moment5.jpeg" alt="">
+    <img src="images/moment6.jpeg" alt="">
+  </div>
+</section>
+
+<!-- Cart Sidebar -->
+<div id="cart-sidebar" style="position: fixed; bottom: 20px; right: 20px; width: 280px; background: white; border-radius: 16px; padding: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 1000; font-family: inherit;">
+  <h4 style="margin:0 0 10px 0;">Your Cart <i class="fas fa-shopping-cart"></i></h4>
+  <div id="cart-items-list" style="max-height: 200px; overflow-y: auto;"></div>
+  <div style="border-top: 1px solid #ddd; margin: 8px 0; padding-top: 8px; font-weight: bold;">
+    Total: ৳<span id="cart-total">0</span>
+  </div>
+  <button id="checkout-btn" class="btn" style="width: 100%;">Checkout</button>
+</div>
+
+<section id="contact" class="contact">
+  <div class="container section-header">
+    <h2>Contact & Order</h2>
+    <p>Have a question or want to place an order? Send us a message.</p>
+  </div>
+  <div class="container contact-grid">
+    <form class="contact-form" onsubmit="return false;">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Email address" required>
+      <textarea name="message" rows="5" placeholder="Message / Order details" required></textarea>
+      <button class="btn">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <h3>Visit Us</h3>
+      <p>Opposite of UITS Permanent Campus, Dhaka, Bangladesh</p>
+      <p><strong>Hours:</strong> Sat–Thu • 8:00 am — 10:00 pm</p>
+      <h3>Phone</h3>
+      <p>+880 1733704150</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> CafeBar — All rights reserved.</p>
+    <div class="socials">
+      <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
